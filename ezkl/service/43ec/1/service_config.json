@@ -10,7 +10,7 @@
   ],
   "service": {
     "host": "127.0.0.1",
-    "port": 8102,
+    "port": 8105,
     "max_concurrent": 10
   }
 }
