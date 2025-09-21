@@ -1,0 +1,16 @@
+{
+  "models": [
+    {
+      "name": "31df94d233053d9648c3c57362d9aa8aaa0f77761ac520af672103dbb387a6a5",
+      "circuit_path": "~/.bittensor/omron/models/model_31df94d233053d9648c3c57362d9aa8aaa0f77761ac520af672103dbb387a6a5/model.compiled",
+      "pk_path": "~/.bittensor/omron/models/model_31df94d233053d9648c3c57362d9aa8aaa0f77761ac520af672103dbb387a6a5/pk.key",
+      "vk_path": "~/.bittensor/omron/models/model_31df94d233053d9648c3c57362d9aa8aaa0f77761ac520af672103dbb387a6a5/vk.key",
+      "srs_path": "~/.ezkl/srs/kzg19.srs"
+    }
+  ],
+  "service": {
+    "host": "127.0.0.1",
+    "port": 8104,
+    "max_concurrent": 10
+  }
+}
