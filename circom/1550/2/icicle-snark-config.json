@@ -1,6 +1,16 @@
 {
-    "service": {
-      "port": 8108,
-      "host": "127.0.0.1"
-    }
+  "service": {
+    "port": 8108,
+    "host": "127.0.0.1"
+  },
+  "circuit": {
+    "file": "/workspace/project-config/circom/graph_1550.bin",
+    "sample_input": "/workspace/project-config/inputs/input_trans_1550.json"
+  },
+  "zkey": {
+    "file": "/root/.bittensor/omron/models/model_1550853037e01d93c0831e2a4f80de7811b1c6780fb36b3cee89f4ba524df1be/circuit.zkey"
+  },
+  "device": {
+    "type": "CUDA"
+  }
 }
